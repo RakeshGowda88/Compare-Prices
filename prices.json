@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-23T23:59:21.175Z",
+  "updated": "2026-12-24T23:57:32.270Z",
   "results": {
     "fc7a4b09-3d7b-4e2d-8fdf-4b6fc5d29df0": {
       "Adidas Australia": {
-        "t": "2026-12-23T23:58:11.284Z",
+        "t": "2026-12-24T23:56:22.714Z",
         "status": "blocked or unavailable (HTTP 403)"
       },
       "Myer": {
-        "t": "2026-12-23T23:58:15.986Z",
+        "t": "2026-12-24T23:56:28.133Z",
         "status": "ok",
         "price": 40
       },
       "eBay": {
-        "t": "2026-12-23T23:58:18.182Z",
+        "t": "2026-12-24T23:56:30.292Z",
         "status": "blocked or unavailable (HTTP 403)"
       }
     },
     "fa211ee8-e86a-40c8-8eb7-ecae265ca20f": {
       "JB Hi-Fi": {
-        "t": "2026-12-23T23:58:20.496Z",
+        "t": "2026-12-24T23:56:32.507Z",
         "status": "ok",
         "price": 369
       },
       "Woolworths": {
-        "t": "2026-12-23T23:58:22.644Z",
+        "t": "2026-12-24T23:56:34.615Z",
         "status": "blocked or unavailable (HTTP 403)"
       },
       "BigW": {
-        "t": "2026-12-23T23:59:09.647Z",
+        "t": "2026-12-24T23:57:21.617Z",
         "status": "request failed (TimeoutError)"
       },
       "Officeworks": {
-        "t": "2026-12-23T23:59:12.744Z",
+        "t": "2026-12-24T23:57:23.925Z",
         "status": "ok",
         "price": 368
       },
       "Bunnings": {
-        "t": "2026-12-23T23:59:14.895Z",
+        "t": "2026-12-24T23:57:25.994Z",
         "status": "blocked or unavailable (HTTP 403)"
       },
       "Amazon AU": {
-        "t": "2026-12-23T23:59:16.895Z",
+        "t": "2026-12-24T23:57:27.994Z",
         "status": "manual only (Amazon terms)"
       },
       "Harvey Norman": {
-        "t": "2026-12-23T23:59:19.173Z",
+        "t": "2026-12-24T23:57:30.269Z",
         "status": "price not found in page"
       }
     }
